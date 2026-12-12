@@ -87,6 +87,7 @@
 - [tsujun](https://github.com/matsumana/tsujun) - Yet another Web UI for KSQL.
 - [kowl](https://github.com/cloudhut/kowl)
 - [akhq](https://akhq.io)
+- [Alginte](https://www.alginte.com) - Self-hosted Kafka console with a visual Kafka Streams builder, SQL over topics through an embedded DuckDB, and an MCP endpoint for AI agents.
 
 ### Kafka Streams
 
