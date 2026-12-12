@@ -73,6 +73,7 @@
 - [Strimzi Kafka CLI](https://github.com/systemcraftsman/strimzi-kafka-cli) - A CLI for Strimzi Kafka Operator.
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose.
 - [Decaton](https://github.com/line/decaton) - High throughput asynchronous task processing framework
+- [OpenBroker](https://github.com/sudoitir/openbroker) - Framework-free Java API with JDBC-style drivers to inspect and operate Apache Kafka, RabbitMQ and ActiveMQ Artemis, each proven by a conformance kit against a real broker.
 
 ### Kafka UI
 
@@ -87,6 +88,7 @@
 - [tsujun](https://github.com/matsumana/tsujun) - Yet another Web UI for KSQL.
 - [kowl](https://github.com/cloudhut/kowl)
 - [akhq](https://akhq.io)
+- [Rahdar](https://github.com/sudoitir/rahdar) - Operations console for Apache Kafka, RabbitMQ and ActiveMQ Artemis clusters, with consumer lag shown as an estimate, previews before destructive actions and an approval gate for people and AI assistants.
 
 ### Kafka Streams
 
